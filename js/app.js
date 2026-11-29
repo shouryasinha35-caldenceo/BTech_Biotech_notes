@@ -82,9 +82,6 @@ function renderHome() {
 }
 
 function openSubject(id) {
-  if (id === 'em1') {
-    loadEM1FromJSON();
-  } else {
     alert('Content for this subject is coming soon.');
   }
 }
