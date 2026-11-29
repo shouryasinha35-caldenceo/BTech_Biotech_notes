@@ -11,11 +11,38 @@
     },
     {
       "id": "envsci",
-      "name": "Environment Science",
+      "name": "Environmental Science",
       "short": "ENV",
       "type": "Theory",
       "icon": "🌿",
-      "desc": "Environmental studies, ecosystems, pollution, sustainability, and related topics for the semester.",
+      "desc": "Ecosystems, pollution, sustainability, environmental laws and related topics.",
+      "active": true
+    },
+    {
+      "id": "physics",
+      "name": "Engineering Physics",
+      "short": "PHY",
+      "type": "Theory",
+      "icon": "⚡",
+      "desc": "Mechanics, optics, electromagnetism, modern physics and related topics.",
+      "active": true
+    },
+    {
+      "id": "computing",
+      "name": "Introduction to Computing and 'C' Programming",
+      "short": "C Prog",
+      "type": "Theory",
+      "icon": "💻",
+      "desc": "Fundamentals of computing, algorithms, and C programming language.",
+      "active": true
+    },
+    {
+      "id": "biology",
+      "name": "Biology for Engineers",
+      "short": "BIO",
+      "type": "Theory",
+      "icon": "🧬",
+      "desc": "Cell biology, genetics, microbiology and other biology topics relevant to engineering.",
       "active": true
     }
   ]
