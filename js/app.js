@@ -82,59 +82,7 @@ function renderHome() {
 }
 
 function openSubject(id) {
-    alert('Content for this subject is coming soon.');
-  }
-
-async function loadEM1FromJSON() {
-  try {
-    const res = await fetch('js/EM1/EM1_Complete.json');
-    if (!res.ok) throw new Error('File not found');
-    const data = await res.json();
-
-    let html = `
-      <header>
-        <div>
-          <div class="logo-main">IAR BTech Biotechnology</div>
-          <div class="logo-sub">Engineering Mathematics-1</div>
-        </div>
-        <div class="calden-corner">Calden Biotech</div>
-      </header>
-      <div class="container">
-        <button onclick="renderHome()" style="margin-bottom:1rem">← Back to Subjects</button>
-        <h1>${data.title}</h1>
-    `;
-
-    data.units.forEach(unit => {
-      html += `<h2 style="margin-top:2rem;color:#0ea5e9;">${unit.unit}: ${unit.title}</h2>`;
-      unit.topics.forEach(topic => {
-        html += `
-          <div class="topic-card">
-            <h3>${topic.id} ${topic.title}</h3>
-            <div class="explanation">${topic.explanation}</div>
-            <h4>Questions</h4>
-            ${topic.questions.map(q => `
-              <div class="q-item">
-                <strong>${q.type} (${q.marks} marks)</strong><br>
-                ${q.question}
-                ${q.solution ? `<details><summary>Solution</summary>${q.solution}</details>` : ''}
-              </div>
-            `).join('')}
-          </div>
-        `;
-      });
-    });
-
-    html += `</div>`;
-    document.getElementById('app').innerHTML = html;
-  } catch (err) {
-    console.error(err);
-    document.getElementById('app').innerHTML = `
-      <div class="container">
-        <button onclick="renderHome()">← Back</button>
-        <h2>Failed to load EM-1</h2>
-        <p>${err.message}</p>
-      </div>`;
-  }
+  alert('Content for this subject is coming soon.');
 }
 
 init();
