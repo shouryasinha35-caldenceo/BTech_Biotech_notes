@@ -8,6 +8,15 @@
       "icon": "∑",
       "desc": "Calculus, Differential Equations, Partial differentiation, multivariable calculus, infinite series, improper integrals, Beta & Gamma functions, multiple integrals, vector calculus, and ordinary & partial differential equations.",
       "active": true
+    },
+    {
+      "id": "envsci",
+      "name": "Environment Science",
+      "short": "ENV",
+      "type": "Theory",
+      "icon": "🌿",
+      "desc": "Environmental studies, ecosystems, pollution, sustainability, and related topics for the semester.",
+      "active": true
     }
   ]
 }
