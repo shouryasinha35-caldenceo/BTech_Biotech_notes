@@ -1,8 +1,8 @@
 {
   "users": [
     {"userid": "demo", "password": "demo123", "name": "Demo Student", "status": "active"},
-    {"userid": "shourya", "password": "calden2026", "name": "Shourya Sinha", "status": "active"}
-    {"userid": "paiduser", "password": "calden2026", "name": "Paid User", "status": "active"}
+    {"userid": "shourya", "password": "calden2026", "name": "Shourya Sinha", "status": "active"},
+    {"userid": "paiduser", "password": "calden2026", "name": "Paid User", "status": "active"},
     {"userid": "freeuser", "password": "iar2026", "name": "Shourya Sinha", "status": "active"}
   ]
 }
