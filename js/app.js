@@ -84,7 +84,6 @@ function renderHome() {
 function openSubject(id) {
     alert('Content for this subject is coming soon.');
   }
-}
 
 async function loadEM1FromJSON() {
   try {
