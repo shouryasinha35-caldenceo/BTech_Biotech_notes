@@ -118,7 +118,7 @@ function showEnvSci() {
           <span class="badge">Open Notes</span>
         </div>
         
-        <div class="card" onclick="window.open('js/ENV/imp&pyq_env_SEE.html', '_blank')">
+        <div class="card" onclick="window.open('js/ENV/essential_qs.html', '_blank')">
           <div class="card-icon">📝</div>
           <h3>PYQs & Important Questions</h3>
           <p style="color:#64748b;font-size:0.9rem">Previous year questions</p>
