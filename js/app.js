@@ -89,6 +89,10 @@ function openSubject(id) {
     showEnvSci();
     return;
   }
+  if (id === 'biology') {
+    showBiology();
+    return;
+  }
   alert('Content for this subject is coming soon.');
 }
 
@@ -119,6 +123,31 @@ function showEnvSci() {
           <h3>PYQs & Important Questions</h3>
           <p style="color:#64748b;font-size:0.9rem">Previous year questions</p>
           <span class="badge">Open PYQs</span>
+        </div>
+      </div>
+    </div>
+  `;
+}
+function showBiology() {
+  document.getElementById('app').innerHTML = `
+    <header>
+      <div>
+        <div class="logo-main">IAR BTech Biotechnology</div>
+        <div class="logo-sub">Biology for Engineers</div>
+      </div>
+      <div class="calden-corner">Calden Biotech</div>
+    </header>
+    <div class="container">
+      <button onclick="renderHome()" style="margin-bottom:1.5rem">← Back to Subjects</button>
+      <h1>Biology for Engineers</h1>
+      <p style="color:#64748b;margin-bottom:2rem">Notes</p>
+      
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;">
+        <div class="card" onclick="window.open('js/Bio/SEE_BioNotes.html', '_blank')">
+          <div class="card-icon">🧬</div>
+          <h3>Complete Notes</h3>
+          <p style="color:#64748b;font-size:0.9rem">Full syllabus notes for Biology for Engineers</p>
+          <span class="badge">Open Notes</span>
         </div>
       </div>
     </div>
