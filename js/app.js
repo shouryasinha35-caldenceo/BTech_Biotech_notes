@@ -86,16 +86,19 @@ function renderHome() {
 
 function openSubject(id) {
   if (id === 'envsci') {
-    showEnvSci();
+    alert('The Exam is over for the subject');
     return;
   }
   if (id === 'biology') {
     showBiology();
     return;
   }
-  alert('The Exam is over for the subject');
+  if (id === 'computing') {
+    showComputing();
+    return;
+  }
+  alert('The Content is coming soon coming soon');
 }
-
 function showBiology() {
   document.getElementById('app').innerHTML = `
     <header>
@@ -116,6 +119,38 @@ function showBiology() {
           <h3>Complete Notes</h3>
           <p style="color:#64748b;font-size:0.9rem">Full syllabus notes for Biology for Engineers</p>
           <span class="badge">Open Notes</span>
+        </div>
+      </div>
+    </div>
+  `;
+}
+function showComputing() {
+  document.getElementById('app').innerHTML = `
+    <header>
+      <div>
+        <div class="logo-main">IAR BTech Biotechnology</div>
+        <div class="logo-sub">Introduction to Computing and 'C' Programming</div>
+      </div>
+      <div class="calden-corner">Calden Biotech</div>
+    </header>
+    <div class="container">
+      <button onclick="renderHome()" style="margin-bottom:1.5rem">← Back to Subjects</button>
+      <h1>Introduction to Computing and 'C' Programming</h1>
+      <p style="color:#64748b;margin-bottom:2rem">Notes and Programme Knowledge</p>
+      
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;">
+        <div class="card" onclick="window.open('js/Computer/C_EndSEM_notes.html', '_blank')">
+          <div class="card-icon">📝</div>
+          <h3>Notes</h3>
+          <p style="color:#64748b;font-size:0.9rem">Complete notes and questions</p>
+          <span class="badge">Open Notes</span>
+        </div>
+        
+        <div class="card" onclick="window.open('js/Computer/C_EndSEM_Programs.html', '_blank')">
+          <div class="card-icon">💻</div>
+          <h3>Programme Logic</h3>
+          <p style="color:#64748b;font-size:0.9rem">Program logic and examples</p>
+          <span class="badge">Open Programs</span>
         </div>
       </div>
     </div>
