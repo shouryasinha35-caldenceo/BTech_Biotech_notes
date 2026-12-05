@@ -93,7 +93,7 @@ function openSubject(id) {
     showBiology();
     return;
   }
-  alert('Content for this subject is coming soon.');
+  alert('The Exam is over for the subject');
 }
 
 function showEnvSci() {
