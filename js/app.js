@@ -97,6 +97,10 @@ function openSubject(id) {
     showComputing();
     return;
   }
+  if (id === 'physics') {
+    showPhysics();
+    return;
+  }
   alert('The Content is coming soon coming soon');
 }
 function showBiology() {
@@ -151,6 +155,31 @@ function showComputing() {
           <h3>Programme Logic</h3>
           <p style="color:#64748b;font-size:0.9rem">Program logic and examples</p>
           <span class="badge">Open Programs</span>
+        </div>
+      </div>
+    </div>
+  `;
+}
+function showPhysics() {
+  document.getElementById('app').innerHTML = `
+    <header>
+      <div>
+        <div class="logo-main">IAR BTech Biotechnology</div>
+        <div class="logo-sub">Engineering Physics</div>
+      </div>
+      <div class="calden-corner">Calden Biotech</div>
+    </header>
+    <div class="container">
+      <button onclick="renderHome()" style="margin-bottom:1.5rem">← Back to Subjects</button>
+      <h1>Engineering Physics</h1>
+      <p style="color:#64748b;margin-bottom:2rem">Notes</p>
+      
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;">
+        <div class="card" onclick="window.open('js/PHY/SEE_EPY_UNCOMPNOTES.pdf', '_blank')">
+          <div class="card-icon">⚡</div>
+          <h3>Complete Notes</h3>
+          <p style="color:#64748b;font-size:0.9rem">Engineering Physics notes</p>
+          <span class="badge">Open Notes</span>
         </div>
       </div>
     </div>
