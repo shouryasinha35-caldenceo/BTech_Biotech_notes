@@ -101,6 +101,42 @@ function openSubject(id) {
   alert('The Exam is over for the subject');
     return;
   }
+  if (id === 'em1') {
+    showEM1();
+    return;
+  }
   alert('The Content is coming soon coming soon');
+}
+function showEM1() {
+  document.getElementById('app').innerHTML = `
+    <header>
+      <div>
+        <div class="logo-main">IAR BTech Biotechnology</div>
+        <div class="logo-sub">Engineering Mathematics-1</div>
+      </div>
+      <div class="calden-corner">Calden Biotech</div>
+    </header>
+    <div class="container">
+      <button onclick="renderHome()" style="margin-bottom:1.5rem">← Back to Subjects</button>
+      <h1>Engineering Mathematics-1</h1>
+      <p style="color:#64748b;margin-bottom:2rem">Notes and Formula Sheet</p>
+      
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;">
+        <div class="card" onclick="window.open('js/EM1/SEE_EM1_Notes.html', '_blank')">
+          <div class="card-icon">∑</div>
+          <h3>Notes</h3>
+          <p style="color:#64748b;font-size:0.9rem">Complete notes for Engineering Mathematics-1</p>
+          <span class="badge">Open Notes</span>
+        </div>
+        
+        <div class="card" onclick="window.open('js/EM1/SEE_EM1_Formulas.html', '_blank')">
+          <div class="card-icon">📐</div>
+          <h3>Formula Sheet</h3>
+          <p style="color:#64748b;font-size:0.9rem">Important formulas</p>
+          <span class="badge">Open Formulas</span>
+        </div>
+      </div>
+    </div>
+  `;
 }
 init();
